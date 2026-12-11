@@ -1,5 +1,7 @@
 title: "Elon Musk Stocks"
 email: contact@elon-musk-stocks.com
+# Paste your deployed Google Apps Script Web App URL below to enable the contact form
+contact_script_url: "https://script.google.com/macros/s/AKfycbzaEfM4n3eSC-uoGOrTiYeiOTLwRO9U9HNQuif71mJzbe2zFNkvKEZ2YUfgQ8JAjhkgHA/exec"
 timezone: UTC
 baseurl: ""
 permalink: "/:title/"

@@ -7,3 +7,5 @@ Gemfile.lock
 chrome_profile/
 debug_*.png
 gsc_progress.json
+__pycache__/
+*.py[cod]

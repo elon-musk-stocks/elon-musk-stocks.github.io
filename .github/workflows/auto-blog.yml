@@ -1,10 +1,11 @@
 name: Gemini AI Auto Blog Publisher
 on:
-  push:
-    branches: [ master ]
   schedule:
-    - cron: "0 */23 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   publish:
@@ -91,14 +92,14 @@ jobs:
           # Pull latest changes first to avoid conflicts
           git pull --rebase origin master || echo "Already up to date"
           
-          # Add everything
-          git add .
-          
+          # Stage only generated post artifacts and updated keywords list
+          git add _posts/ assets/images/ keywords.txt
+
           # Show status
           git status
-          
-          # Commit if there are changes
-          if [ -n "$(git status --porcelain)" ]; then
+
+          # Commit only if there are staged changes
+          if ! git diff --cached --quiet; then
             git commit -m "🤖 Auto-post: $(date +'%Y-%m-%d')"
             git push origin master
             echo "✅ Changes pushed"

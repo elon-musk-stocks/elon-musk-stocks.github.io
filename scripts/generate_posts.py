@@ -1,6 +1,7 @@
 """Main script to generate blog posts automatically with GSC indexing"""
 import os
 import random
+import sys
 import time
 import datetime
 
@@ -21,7 +22,7 @@ def main():
     # Verify environment variables
     if not GEMINI_API_KEY:
         print("❌ GEMINI_API_KEY not found")
-        return
+        sys.exit(1)
     print("✅ GEMINI_API_KEY found")
     
     # Check for Google Custom Search API keys (for image generation)
@@ -29,7 +30,7 @@ def main():
         print("❌ Google Custom Search API credentials not found")
         print("   Required: GOOGLE_SEARCH_API_KEY and GOOGLE_SEARCH_ENGINE_ID")
         print("   Image generation will fail without these keys")
-        return
+        sys.exit(1)
     print("✅ GOOGLE_SEARCH_API_KEY found")
     print("✅ GOOGLE_SEARCH_ENGINE_ID found")
     
@@ -212,6 +213,7 @@ def main():
     if posts_generated == 0:
         print(f"\n⚠️ No posts were generated this run")
         print(f"💡 Check the logs above for errors")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
