@@ -5,6 +5,7 @@
   var submitBtn = document.getElementById('contact-submit');
   var statusEl = document.getElementById('contact-status');
   var defaultBtnText = submitBtn ? submitBtn.textContent : 'Send';
+  var contactEmail = (form.dataset.contactEmail || 'codingrhodes@gmail.com').trim();
 
   function showStatus(type, message) {
     if (!statusEl) return;
@@ -30,7 +31,7 @@
     var scriptUrl = (form.dataset.scriptUrl || '').trim();
     if (!scriptUrl) {
       console.warn('Contact form script URL is not configured in _config.yml (contact_script_url).');
-      showStatus('danger', 'The contact form is temporarily unavailable. Please email us at contact@elon-musk-stocks.com.');
+      showStatus('danger', 'The contact form is temporarily unavailable. Please email us at ' + contactEmail + '.');
       return;
     }
 
@@ -65,7 +66,7 @@
       showStatus('success', 'Thank you! Your message has been received. We will reply soon.');
     } catch (err) {
       console.error('Contact form submission error:', err);
-      showStatus('danger', 'Could not send message right now. Please email us directly at contact@elon-musk-stocks.com.');
+      showStatus('danger', 'Could not send message right now. Please email us directly at ' + contactEmail + '.');
     } finally {
       if (submitBtn) {
         submitBtn.disabled = false;

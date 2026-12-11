@@ -35,7 +35,7 @@ Elon Musk Stocks aims to make complex financial and technical news **engaging, d
 We’d love to hear from you!  
 For analysis requests, collaborations, or partnership inquiries:
 
-📧 **contact@elon-musk-stocks.com**
+📧 **codingrhodes@gmail.com**
 
 Join the circle, support our mission, and let’s track the future of humanity together! 🚀  
 _#Muskonomy #AlphaInvestor #Tesla #SpaceX_

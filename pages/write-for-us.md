@@ -10,7 +10,7 @@ Welcome to the official page of **[Elon Musk Stocks](https://elon-musk-stocks.gi
 
 Our platform serves as a growing and valuable hub for guest contributors, financial analysts, and tech writers looking to share their insights with a forward-thinking audience.
 
-For submissions or inquiries, contact us at: **[contact@elon-musk-stocks.com](mailto:contact@elon-musk-stocks.com)**
+For submissions or inquiries, contact us at: **[codingrhodes@gmail.com](mailto:codingrhodes@gmail.com)**
 
 ---
 
@@ -76,7 +76,7 @@ Please follow these editorial requirements:
 
 Submit your article as a **Google Doc** or **Markdown file** to:
 
-📩 **[contact@elon-musk-stocks.com](mailto:contact@elon-musk-stocks.com)**
+📩 **[codingrhodes@gmail.com](mailto:codingrhodes@gmail.com)**
 
 Response time: **24–48 hours**.
 
@@ -118,7 +118,7 @@ For agency partnerships or bulk submissions, please contact us for custom rates.
 
 Send your completed draft to:
 
-**[contact@elon-musk-stocks.com](mailto:contact@elon-musk-stocks.com)**
+**[codingrhodes@gmail.com](mailto:codingrhodes@gmail.com)**
 
 We look forward to featuring your analysis on **elon-musk-stocks.github.io**!
 

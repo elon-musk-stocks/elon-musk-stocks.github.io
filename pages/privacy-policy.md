@@ -90,7 +90,7 @@ Elon Musk Stocks may update this policy from time to time. When Elon Musk Stocks
 
 If you have any questions about this Privacy Policy, you can contact us:
 
-**Email**: [contact@elon-musk-stocks.com]
+**Email**: [codingrhodes@gmail.com](mailto:codingrhodes@gmail.com)
 
 Thank you for trusting **[Elon Musk Stocks](https://elon-musk-stocks.github.io/)** – your source for market analysis and the future of technology!
 

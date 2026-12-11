@@ -5,7 +5,7 @@ permalink: "/contact/"
 description: "Get in touch with the Alpha Investor team. Whether you have analysis requests, feedback, or collaboration inquiries, we’re here to connect with fellow Elon Musk enthusiasts and investors worldwide."
 comments: false
 ---
-<form id="contact-form" data-script-url="{{ site.contact_script_url }}">
+<form id="contact-form" data-script-url="{{ site.contact_script_url }}" data-contact-email="{{ site.email }}">
 <p class="mb-4">Thank you for your interest in getting in touch with us. Please fill the form below or you can also  📧 email your query to us at <a href="mailto:{{ site.email }}">{{ site.email }}</a>
 . We will reply as soon as possible!</p>
 <input type="hidden" name="site" value="{{ site.title }}">

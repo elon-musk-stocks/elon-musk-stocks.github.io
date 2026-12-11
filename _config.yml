@@ -1,5 +1,5 @@
 title: "Elon Musk Stocks"
-email: contact@elon-musk-stocks.com
+email: codingrhodes@gmail.com
 # Paste your deployed Google Apps Script Web App URL below to enable the contact form
 contact_script_url: "https://script.google.com/macros/s/AKfycbzaEfM4n3eSC-uoGOrTiYeiOTLwRO9U9HNQuif71mJzbe2zFNkvKEZ2YUfgQ8JAjhkgHA/exec"
 timezone: UTC
@@ -29,7 +29,7 @@ authors:
     name: Alpha Investor
     display_name: Alpha Investor
     avatar: 'assets/images/alpha-investor.png'
-    email: contact@elon-musk-stocks.com
+    email: codingrhodes@gmail.com
     web: https://elon-musk-stocks.github.io
     twitter: https://x.com/elonmusk
     description: "Expert analysis on Tesla, SpaceX, and the broader Elon Musk ecosystem. Providing deep dives into stock performance, innovation, and futuristic ventures."
