@@ -92,8 +92,8 @@ jobs:
           # Pull latest changes first to avoid conflicts
           git pull --rebase origin master || echo "Already up to date"
           
-          # Stage only generated post artifacts and updated keywords list
-          git add _posts/ assets/images/ keywords.txt
+          # Stage only generated post artifacts and used topics state
+          git add _posts/ assets/images/ _data/used_topics.json
 
           # Show status
           git status
